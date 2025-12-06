@@ -1,0 +1,927 @@
+[
+  {
+    "question": "What religious belief did William Miller initially hold before returning to Christianity?",
+    "options": ["Deism", "Calvinism", "Unitarianism", "Catholicism"],
+    "answer": "Deism"
+  },
+  {
+    "question": "What event led Miller to question his deistic beliefs?",
+    "options": ["The American Revolution", "The Great Awakening", "The War of 1812", "The French Revolution"],
+    "answer": "The War of 1812"
+  },
+  {
+    "question": "During which religious revival did William Miller return to Christianity?",
+    "options": ["The First Great Awakening", "The Second Great Awakening", "The Reformation", "The Millerite Revival"],
+    "answer": "The Second Great Awakening"
+  },
+  {
+    "question": "What method did William Miller use to study the Bible?",
+    "options": ["He attended theological seminary", "He compared scripture with scripture", "He followed church traditions", "He relied on oral teachings"],
+    "answer": "He compared scripture with scripture"
+  },
+  {
+    "question": "Which book of the Bible did Miller focus on in his prophecy studies?",
+    "options": ["Revelation", "Isaiah", "Daniel", "Ezekiel"],
+    "answer": "Daniel"
+  },
+  {
+    "question": "What did Miller calculate from Daniel 8:14?",
+    "options": ["The Second Coming would occur in 1843", "The end of the world would come in 1776", "The fall of the Roman Empire", "The re-establishment of Israel"],
+    "answer": "The Second Coming would occur in 1843"
+  },
+  {
+    "question": "How did William Miller interpret the cleansing of the sanctuary mentioned in Daniel 8:14?",
+    "options": ["As the purification of the Jewish temple", "As the return of Christ to cleanse the earth", "As the end of the Mosaic Law", "As a symbolic renewal of the church"],
+    "answer": "As the return of Christ to cleanse the earth"
+  },
+  {
+    "question": "Why did William Miller hesitate to present his findings about the Second Coming?",
+    "options": ["He feared misleading others", "He was waiting for confirmation from the church", "He did not have sufficient resources", "He preferred to keep it secret"],
+    "answer": "He feared misleading others"
+  },
+  {
+    "question": "In what year did William Miller first publicly present his belief about Christ's return?",
+    "options": ["1818", "1823", "1831", "1840"],
+    "answer": "1831"
+  },
+  {
+    "question": "What major obstacle delayed Miller from initially accepting speaking invitations?",
+    "options": ["Lack of transportation", "Family resistance", "Lack of confidence", "Poor health"],
+    "answer": "Lack of confidence"
+  },
+  {
+    "question": "Who became one of Miller's earliest converts among the clergy?",
+    "options": ["George Storrs", "S. S. Snow", "Joshua V. Himes", "Hiram Edson"],
+    "answer": "Joshua V. Himes"
+  },
+  {
+    "question": "What role did Joshua V. Himes play in the Millerite movement?",
+    "options": ["Chief theologian", "Chief publicist", "Chief financier", "Chief organizer"],
+    "answer": "Chief publicist"
+  },
+  {
+    "question": "Where was Joshua V. Himes serving as pastor when he first invited William Miller to speak?",
+    "options": ["New York City", "Philadelphia", "Chardon Street Chapel in Boston", "Portland, Maine"],
+    "answer": "Chardon Street Chapel in Boston"
+  },
+  {
+    "question": "Which publication did Himes start to promote the Second Advent message?",
+    "options": ["The Present Truth", "Signs of the Times", "The Midnight Cry", "The Review and Herald"],
+    "answer": "Signs of the Times"
+  },
+  {
+    "question": "What publication was launched by Himes to awaken people to the nearness of the Second Coming?",
+    "options": ["The Signs of the Times", "The Midnight Cry", "The Advent Review", "The True Sabbath"],
+    "answer": "The Midnight Cry"
+  },
+  {
+    "question": "How many camp meetings did the Millerites hold between 1842 and 1844?",
+    "options": ["50", "130", "200", "300"],
+    "answer": "130"
+  },
+  {
+    "question": "What major innovation did Himes introduce to accommodate large camp meeting crowds?",
+    "options": ["Mobile preaching stands", "A large tent", "Portable printing press", "Lantern slides"],
+    "answer": "A large tent"
+  },
+  {
+    "question": "Which of the following best describes Charles Fitch's \"Fall of Babylon\" teaching?",
+    "options": ["The fall of the Papacy", "The fall of Protestant churches that rejected the Advent message", "The fall of the Ottoman Empire", "The fall of the literal city of Babylon"],
+    "answer": "The fall of Protestant churches that rejected the Advent message"
+  },
+  {
+    "question": "What did Fitch urge believers to do in light of the fall of Babylon?",
+    "options": ["Pray for the churches", "Come out of the churches that rejected the Advent message", "Join the Millerite political party", "Fund the publishing work"],
+    "answer": "Come out of the churches that rejected the Advent message"
+  },
+  {
+    "question": "What was William Miller's stance on separating from established churches?",
+    "options": ["He strongly urged it", "He was hesitant and did not urge it", "He believed it was essential for salvation", "He left the decision to individual conscience"],
+    "answer": "He was hesitant and did not urge it"
+  },
+  {
+    "question": "What was the date set for Christ's return according to the Seventh-Month Movement?",
+    "options": ["March 21, 1844", "October 22, 1844", "December 25, 1844", "April 18, 1844"],
+    "answer": "October 22, 1844"
+  },
+  {
+    "question": "Who introduced the specific date of October 22, 1844, for the Second Coming?",
+    "options": ["William Miller", "Joshua V. Himes", "S. S. Snow", "Joseph Bates"],
+    "answer": "S. S. Snow"
+  },
+  {
+    "question": "What was the immediate reaction of Millerite believers to the October 22 date?",
+    "options": ["Skepticism", "Enthusiastic acceptance", "Mixed emotions", "Complete rejection"],
+    "answer": "Enthusiastic acceptance"
+  },
+  {
+    "question": "What event became known as the \"Great Disappointment\"?",
+    "options": ["The failure of the date change in March 1844", "The failure of Christ to return on October 22, 1844", "The persecution of Millerites", "The loss of their property"],
+    "answer": "The failure of Christ to return on October 22, 1844"
+  },
+  {
+    "question": "How did Hiram Edson respond to the Great Disappointment?",
+    "options": ["He abandoned his faith", "He had a visionary experience that led to new insights", "He returned to his former church", "He publicly apologized for the error"],
+    "answer": "He had a visionary experience that led to new insights"
+  },
+  {
+    "question": "In what direction did Hiram Edson's vision lead the future of Adventism?",
+    "options": ["Toward the realization of the spiritual return of Christ", "Toward the idea of Christ entering the Most Holy Place in heaven", "Toward the re-calculation of the date", "Toward the study of the state of the dead"],
+    "answer": "Toward the idea of Christ entering the Most Holy Place in heaven"
+  },
+  {
+    "question": "What was the purpose of the General Conference of Christians Expecting the Advent?",
+    "options": ["To declare a new date", "To unify Adventist believers and plan outreach efforts", "To separate from all non-Adventist churches", "To establish a new political party"],
+    "answer": "To unify Adventist believers and plan outreach efforts"
+  },
+  {
+    "question": "What method did Millerites use to spread their message internationally?",
+    "options": ["Sending official missionaries", "Publishing literature and sending it via ships", "Using the telegraph", "Conducting global camp meetings"],
+    "answer": "Publishing literature and sending it via ships"
+  },
+  {
+    "question": "Which group of believers began forming after the Great Disappointment?",
+    "options": ["The Spiritualizers", "The Albany Group", "The Sabbatarian Adventists", "The Conditionalists"],
+    "answer": "The Sabbatarian Adventists"
+  },
+  {
+    "question": "Who was primarily responsible for the organization of camp meetings in the Millerite movement?",
+    "options": ["William Miller", "Joshua V. Himes", "George Storrs", "Joseph Bates"],
+    "answer": "Joshua V. Himes"
+  },
+  {
+    "question": "Who was Charles Fitch, and what role did he play in the Millerite movement?",
+    "options": ["A chief publicist", "A prominent pastor who preached the fall of Babylon", "A theologian who helped establish the sanctuary doctrine", "The first SDA missionary"],
+    "answer": "A prominent pastor who preached the fall of Babylon"
+  },
+  {
+    "question": "How did Millerites respond to their disappointment after October 22, 1844?",
+    "options": ["Most abandoned their Adventist beliefs", "They all united to form a new denomination", "They apologized to their former churches", "They immediately embraced the Sabbath"],
+    "answer": "Most abandoned their Adventist beliefs"
+  },
+  {
+    "question": "Ellen G. White had her first vision after which event?",
+    "options": ["Her marriage to James White", "The Millerite Great Disappointment", "The Albany Conference", "The establishment of the Review and Herald"],
+    "answer": "The Millerite Great Disappointment"
+  },
+  {
+    "question": "Which major event led to the formation of the Seventh-day Adventist Church?",
+    "options": ["The War of 1812", "The Great Disappointment of 1844", "The Second Great Awakening", "The Civil War"],
+    "answer": "The Great Disappointment of 1844"
+  },
+  {
+    "question": "What event marked the beginning of the doctrinal development phase in Adventist history?",
+    "options": ["The Albany Conference", "The Great Disappointment", "The first Sabbath Conference", "The organization of the General Conference"],
+    "answer": "The Great Disappointment"
+  },
+  {
+    "question": "What was the primary cause of confusion among Millerites after October 22, 1844?",
+    "options": ["The loss of their property", "The failure of Christ to return as predicted", "The rise of false prophets", "Disagreement over tithing"],
+    "answer": "The failure of Christ to return as predicted"
+  },
+  {
+    "question": "Which of the following was a prominent leader of the Albany group that formed after the Great Disappointment?",
+    "options": ["James White", "Joseph Bates", "Joshua V. Himes", "Hiram Edson"],
+    "answer": "Joshua V. Himes"
+  },
+  {
+    "question": "Which group of Millerites believed that Christ had returned in a spiritual form in 1844?",
+    "options": ["The Albany Group", "The Sabbatarians", "The Spiritualizers", "The Conditionalists"],
+    "answer": "The Spiritualizers"
+  },
+  {
+    "question": "What new understanding emerged regarding the cleansing of the sanctuary?",
+    "options": ["The earth was being cleansed by fire", "Christ had entered the Most Holy Place in heaven to begin His work there", "The sanctuary was merely symbolic", "The temple in Jerusalem would be rebuilt"],
+    "answer": "Christ had entered the Most Holy Place in heaven to begin His work there"
+  },
+  {
+    "question": "Which specific event in the sanctuary service was reinterpreted by the Adventists after the Disappointment?",
+    "options": ["Christ entering the Holy Place in heaven", "Christ entering the Most Holy Place in heaven", "The day of Atonement", "The daily sacrifice"],
+    "answer": "Christ entering the Most Holy Place in heaven"
+  },
+  {
+    "question": "Who co-authored the study that led to the redefinition of the sanctuary after 1844?",
+    "options": ["James White and Joseph Bates", "Hiram Edson, O.R.L. Crosier, and F.B. Hahn", "Ellen White and Uriah Smith", "William Miller and Joshua V. Himes"],
+    "answer": "Hiram Edson, O.R.L. Crosier, and F.B. Hahn"
+  },
+  {
+    "question": "What major doctrinal conclusion did Edson, Crosier, and Hahn reach regarding the heavenly sanctuary?",
+    "options": ["Christ had finished His work there", "Christ had begun a new phase of ministry in the Most Holy Place", "The sanctuary was no longer important", "The sanctuary was the New Jerusalem"],
+    "answer": "Christ had begun a new phase of ministry in the Most Holy Place"
+  },
+  {
+    "question": "What key doctrine did the study of Edson and his colleagues establish?",
+    "options": ["The millennium", "The investigative judgment", "Conditional immortality", "The three angels' messages"],
+    "answer": "The investigative judgment"
+  },
+  {
+    "question": "What biblical passage did Millerites use to support the 2300-day prophecy?",
+    "options": ["Revelation 12:6", "Daniel 8:14", "Matthew 24:14", "Isaiah 58:13"],
+    "answer": "Daniel 8:14"
+  },
+  {
+    "question": "Which book of the Bible became central to the Sabbatarian Adventists’ understanding of the sanctuary doctrine?",
+    "options": ["Revelation", "Hebrews", "Daniel", "Ezekiel"],
+    "answer": "Hebrews"
+  },
+  {
+    "question": "Which doctrine was introduced by George Storrs to counter the belief in eternal torment?",
+    "options": ["Conditional Immortality/Annihilation", "Universalism", "Purgatory", "Secret Rapture"],
+    "answer": "Conditional Immortality/Annihilation"
+  },
+  {
+    "question": "What was the Millerites’ view on the state of the dead before the Advent?",
+    "options": ["The dead go immediately to heaven or hell", "The dead are unconscious (soul sleep)", "The dead wander the earth", "Only the righteous are conscious"],
+    "answer": "The dead are unconscious (soul sleep)"
+  },
+  {
+    "question": "What doctrine did George Storrs help popularize among post-1844 Adventists?",
+    "options": ["The Sabbath", "Conditional Immortality", "Health Reform", "Tithing"],
+    "answer": "Conditional Immortality"
+  },
+  {
+    "question": "Where did Ellen Harmon (later White) have her first vision?",
+    "options": ["Battle Creek, Michigan", "Portland, Maine", "Rochester, New York", "Washington, New Hampshire"],
+    "answer": "Portland, Maine"
+  },
+  {
+    "question": "The vision of the \"narrow path\" confirmed the faithfulness of which group after the Great Disappointment?",
+    "options": ["The Albany Group", "The Sabbatarian Adventists", "The Methodists", "The Baptists"],
+    "answer": "The Sabbatarian Adventists"
+  },
+  {
+    "question": "What event in the Bible did Millerites believe symbolized their \"sweet but bitter\" experience?",
+    "options": ["The marriage of the Lamb", "Revelation 10's bittersweet scroll", "The seven plagues", "The parable of the ten virgins"],
+    "answer": "Revelation 10's bittersweet scroll"
+  },
+  {
+    "question": "In what year was the Albany Conference held?",
+    "options": ["1844", "1845", "1848", "1850"],
+    "answer": "1845"
+  },
+  {
+    "question": "What was the significance of the Albany Conference in 1845?",
+    "options": ["It led to the adoption of the Sabbath", "It was an attempt to organize and stabilize the Millerite movement after the Disappointment", "It was where the name 'Seventh-day Adventist' was suggested", "It established the first publishing house"],
+    "answer": "It was an attempt to organize and stabilize the Millerite movement after the Disappointment"
+  },
+  {
+    "question": "What did Ellen Harmon (later White) experience in December 1844?",
+    "options": ["A vision of Christ entering the Most Holy Place", "A vision of the Advent people walking on a narrow path toward the heavenly city", "A vision of the Sabbath", "A vision of the health reform message"],
+    "answer": "A vision of the Advent people walking on a narrow path toward the heavenly city"
+  },
+  {
+    "question": "What role did Ellen White’s visions play in the development of Adventist doctrine?",
+    "options": ["They were the primary source of all doctrine", "They confirmed doctrines derived from Bible study", "They replaced the need for Bible study", "They introduced new theological pillars"],
+    "answer": "They confirmed doctrines derived from Bible study"
+  },
+  {
+    "question": "Who was the prominent Sabbatarian Adventist leader who helped establish the Sabbath as a key doctrine?",
+    "options": ["James White", "Joseph Bates", "Uriah Smith", "J. N. Andrews"],
+    "answer": "Joseph Bates"
+  },
+  {
+    "question": "What was James White's main contribution during the early doctrinal phase?",
+    "options": ["He was the chief theologian", "He was a key publisher and organizer of the Sabbatarian movement", "He introduced the sanctuary doctrine", "He gave the first Sabbath sermon"],
+    "answer": "He was a key publisher and organizer of the Sabbatarian movement"
+  },
+  {
+    "question": "What two central themes did James White emphasize in his early writings?",
+    "options": ["Tithing and organization", "The seventh-day Sabbath and the Second Coming", "Health reform and education", "Prophecy and spiritual gifts"],
+    "answer": "The seventh-day Sabbath and the Second Coming"
+  },
+  {
+    "question": "Who was the first to publish writings on the seventh-day Sabbath among the early Adventists?",
+    "options": ["James White", "Ellen White", "Joseph Bates", "Rachel Oakes"],
+    "answer": "Joseph Bates"
+  },
+  {
+    "question": "Which Seventh Day Baptist played a key role in introducing the Sabbath to the Millerites?",
+    "options": ["George Storrs", "Rachel Oakes", "William Miller", "John Nevins Andrews"],
+    "answer": "Rachel Oakes"
+  },
+  {
+    "question": "Which Adventist leader was instrumental in making the Sabbath a central doctrine?",
+    "options": ["James White", "Joseph Bates", "Uriah Smith", "Ellen White"],
+    "answer": "Joseph Bates"
+  },
+  {
+    "question": "When did James and Ellen White begin observing the Sabbath?",
+    "options": ["1844", "1846", "1850", "1863"],
+    "answer": "1846"
+  },
+  {
+    "question": "What was Joseph Bates's major contribution to the Sabbath doctrine?",
+    "options": ["He wrote the first Sabbath tract", "He connected the Sabbath to the three angels' messages of Revelation 14", "He proved the change of the Sabbath to Sunday", "He established the Sabbath School"],
+    "answer": "He connected the Sabbath to the three angels' messages of Revelation 14"
+  },
+  {
+    "question": "The doctrine of the Sabbath was primarily based on which part of the Bible?",
+    "options": ["Matthew 28 (The Great Commission)", "Exodus 20 (The Ten Commandments)", "Romans 14 (Liberty of Conscience)", "Genesis 1 (Creation)"],
+    "answer": "Exodus 20 (The Ten Commandments)"
+  },
+  {
+    "question": "What is the Sabbatarian view of the unconscious state of the dead?",
+    "options": ["They are in an intermediate state", "The dead are unconscious until the resurrection", "They immediately go to paradise", "They are in purgatory"],
+    "answer": "The dead are unconscious until the resurrection"
+  },
+  {
+    "question": "What doctrine provided a biblical explanation for the Great Disappointment?",
+    "options": ["The Second Coming", "The sanctuary doctrine", "The state of the dead", "The mark of the beast"],
+    "answer": "The sanctuary doctrine"
+  },
+  {
+    "question": "What was the fate of the wicked according to the doctrine of conditional immortality?",
+    "options": ["Eternal torment in hell", "They would be annihilated in the fires of hell", "They would be converted in the millennium", "They would be resurrected to a new life"],
+    "answer": "They would be annihilated in the fires of hell"
+  },
+  {
+    "question": "Which three leaders are credited with forming the core theological pillars of early Adventism?",
+    "options": ["William Miller, J. V. Himes, and S. S. Snow", "James White, Joseph Bates, and Ellen White", "Uriah Smith, J. N. Andrews, and G. I. Butler", "Hiram Edson, O. R. L. Crosier, and F. B. Hahn"],
+    "answer": "James White, Joseph Bates, and Ellen White"
+  },
+  {
+    "question": "Which of the following is NOT considered a pillar doctrine of Sabbatarian Adventism?",
+    "options": ["The Sabbath", "The Sanctuary/Investigative Judgment", "Conditional Immortality", "Sunday worship"],
+    "answer": "Sunday worship"
+  },
+  {
+    "question": "The three angels’ messages are found in which book of the Bible?",
+    "options": ["Daniel", "Genesis", "Revelation 14", "Matthew"],
+    "answer": "Revelation 14"
+  },
+  {
+    "question": "How did early Adventists interpret the three angels' messages?",
+    "options": ["As a literal set of sermons to be given by three individuals", "As a prophetic description of their mission to preach to the world", "As a sign of the end of the world", "As a call to political action"],
+    "answer": "As a prophetic description of their mission to preach to the world"
+  },
+  {
+    "question": "What was the earliest doctrine developed by Sabbatarian Adventists after the Disappointment?",
+    "options": ["The state of the dead", "The sanctuary doctrine", "The Sabbath", "Health reform"],
+    "answer": "The sanctuary doctrine"
+  },
+  {
+    "question": "Which doctrine did Sabbatarian Adventists use to explain the delay in Christ’s return?",
+    "options": ["The secret rapture", "The investigative judgment", "The Great Controversy", "The change of the Sabbath"],
+    "answer": "The investigative judgment"
+  },
+  {
+    "question": "When did Joseph Bates publish his influential tract on the Sabbath?",
+    "options": ["1844", "1847", "1850", "1863"],
+    "answer": "1847"
+  },
+  {
+    "question": "How did the early Adventists view the law of God in relation to the investigative judgment?",
+    "options": ["It was abolished at the cross", "As the basis for the pre-Advent judgment", "It was only for the Jews", "It was only spiritual"],
+    "answer": "As the basis for the pre-Advent judgment"
+  },
+  {
+    "question": "How did the three angels’ messages shape the mission of Sabbatarian Adventism?",
+    "options": ["It motivated them to build large churches", "It motivated them to preach about God’s final judgment before Christ’s return", "It caused them to withdraw from society", "It led them to focus only on health"],
+    "answer": "It motivated them to preach about God’s final judgment before Christ’s return"
+  },
+  {
+    "question": "Which co-author of the sanctuary doctrine later abandoned the Sabbatarian movement?",
+    "options": ["Hiram Edson", "O.R.L. Crosier", "F.B. Hahn", "James White"],
+    "answer": "O.R.L. Crosier"
+  },
+  {
+    "question": "The period from 1844 to 1848 in Adventist history is best described as:",
+    "options": ["The Era of Organization", "The Era of Doctrinal Development", "The Millerite Era", "The Era of Institution Building"],
+    "answer": "The Era of Doctrinal Development"
+  },
+  {
+    "question": "What was the primary reason Sabbatarian Adventists were initially hesitant about organization?",
+    "options": ["They were too poor", "They feared it would lead to denominationalism and apostasy, like the churches they had left", "They lacked leadership", "Ellen White advised against it"],
+    "answer": "They feared it would lead to denominationalism and apostasy, like the churches they had left"
+  },
+  {
+    "question": "What was the name of the publication that contained the most comprehensive early statement of the sanctuary doctrine?",
+    "options": ["The Present Truth", "The Day-Star Extra", "The Review and Herald", "Signs of the Times"],
+    "answer": "The Day-Star Extra"
+  },
+  {
+    "question": "What was the name of the first Adventist publishing house established by James White?",
+    "options": ["Southern Publishing Association", "Pacific Press", "The Review and Herald", "Signs Publishing"],
+    "answer": "The Review and Herald"
+  },
+  {
+    "question": "Which of the following is NOT a pillar doctrine of the SDA Church?",
+    "options": ["The Sabbath", "The Sanctuary/Investigative Judgment", "Conditional Immortality", "The secret rapture"],
+    "answer": "The secret rapture"
+  },
+  {
+    "question": "According to Acts 1:9-11, how will Jesus return to earth?",
+    "options": ["As a baby in Bethlehem", "The same way He ascended into heaven", "As a spirit", "Through a prophet"],
+    "answer": "The same way He ascended into heaven"
+  },
+  {
+    "question": "What does the Sabbath symbolize according to SDA teachings?",
+    "options": ["The crucifixion", "A sign of God's eternal covenant with His people", "The resurrection", "The giving of the Law"],
+    "answer": "A sign of God's eternal covenant with His people"
+  },
+  {
+    "question": "What does the Sabbath, according to the SDA Church, serve as a memorial of?",
+    "options": ["The flood", "Creation", "Pentecost", "The exodus"],
+    "answer": "Creation"
+  },
+  {
+    "question": "Which day of the week is the Sabbath observed by Seventh-day Adventists?",
+    "options": ["Sunday", "Saturday, the seventh day", "Friday", "Monday"],
+    "answer": "Saturday, the seventh day"
+  },
+  {
+    "question": "Which day does the Sabbath begin and end, according to SDA teachings?",
+    "options": ["Saturday morning to Sunday morning", "Friday sunset to Saturday sunset", "Friday sunrise to Saturday sunrise", "Thursday sunset to Friday sunset"],
+    "answer": "Friday sunset to Saturday sunset"
+  },
+  {
+    "question": "In SDA belief, the Sabbath is a memorial of:",
+    "options": ["The birth of Christ", "The creative power of God", "The ministry of the apostles", "The fall of Babylon"],
+    "answer": "The creative power of God"
+  },
+  {
+    "question": "What are the Ten Commandments considered to be in SDA beliefs?",
+    "options": ["Suggestions for moral living", "Expressions of God's love and will for all ages", "A ceremonial law abolished at the cross", "A guide for the Jewish people only"],
+    "answer": "Expressions of God's love and will for all ages"
+  },
+  {
+    "question": "The Ten Commandments in SDA belief are seen as:",
+    "options": ["Binding only on the Jews", "Binding on all people in every age", "Optional for New Testament believers", "Primarily a moral code"],
+    "answer": "Binding on all people in every age"
+  },
+  {
+    "question": "Which text emphasizes obedience to the Ten Commandments as a sign of love for God?",
+    "options": ["Romans 3:20", "John 15:7-10", "Galatians 5:4", "Hebrews 10:4"],
+    "answer": "John 15:7-10"
+  },
+  {
+    "question": "Which of the following scriptures refers to the Law of God in SDA belief?",
+    "options": ["Ephesians 2:8-9", "Exodus 20:1-17", "Colossians 2:14", "Romans 6:23"],
+    "answer": "Exodus 20:1-17"
+  },
+  {
+    "question": "According to SDA belief, obedience to the Ten Commandments results in:",
+    "options": ["Salvation by works", "Christian character and witness", "Spiritual pride", "Ritualistic worship"],
+    "answer": "Christian character and witness"
+  },
+  {
+    "question": "What is the ultimate purpose of following the Ten Commandments, according to SDA belief?",
+    "options": ["To earn salvation", "To demonstrate love for God and fellow men", "To become a legalist", "To separate from the world"],
+    "answer": "To demonstrate love for God and fellow men"
+  },
+  {
+    "question": "According to SDA beliefs, what is the relationship between grace and obedience to the law?",
+    "options": ["Grace replaces the need for obedience", "Salvation is by grace, and obedience is the fruit of grace", "Obedience earns grace", "Grace and law are separate concepts"],
+    "answer": "Salvation is by grace, and obedience is the fruit of grace"
+  },
+  {
+    "question": "What is a distinguishing feature of Ellen G. White's writings according to SDA beliefs?",
+    "options": ["They are equal in authority to the Bible", "They provide an authoritative source of guidance but are subordinate to the Bible", "They are primarily historical records", "They are only for the early church"],
+    "answer": "They provide an authoritative source of guidance but are subordinate to the Bible"
+  },
+  {
+    "question": "Ellen G. White's writings are considered by the SDA Church to be:",
+    "options": ["Extra-biblical revelation", "A source of truth that must be tested by the Bible", "The sole authority for doctrine", "Primarily devotional literature"],
+    "answer": "A source of truth that must be tested by the Bible"
+  },
+  {
+    "question": "Which of the following is one of the spiritual gifts mentioned in SDA beliefs?",
+    "options": ["Proclamation (evangelism)", "Financial acuity", "Artistic talent", "Political power"],
+    "answer": "Proclamation (evangelism)"
+  },
+  {
+    "question": "Which of the following best describes the gift of prophecy in the SDA church?",
+    "options": ["A gift that ceased after the New Testament era", "A gift manifested in Ellen G. White's ministry", "A gift that only applies to the remnant of Israel", "The ability to predict every future event"],
+    "answer": "A gift manifested in Ellen G. White's ministry"
+  },
+  {
+    "question": "What does the gift of prophecy do according to SDA belief?",
+    "options": ["Predicts the exact day of Christ's return", "Helps guide the church and confirms Bible teachings", "Gives new doctrines outside of the Bible", "Focuses only on the past"],
+    "answer": "Helps guide the church and confirms Bible teachings"
+  },
+  {
+    "question": "Which of these spiritual gifts is NOT mentioned in the SDA beliefs?",
+    "options": ["Teaching", "Healing", "Administration", "Business management"],
+    "answer": "Business management"
+  },
+  {
+    "question": "Which of the following is NOT one of the key spiritual gifts listed in SDA beliefs?",
+    "options": ["Prophecy", "Administration", "Political leadership", "Service"],
+    "answer": "Political leadership"
+  },
+  {
+    "question": "Which of the following is NOT a spiritual gift according to SDA teachings?",
+    "options": ["Giving", "Exhortation", "Wealth creation", "Knowledge"],
+    "answer": "Wealth creation"
+  },
+  {
+    "question": "In SDA beliefs, what is the purpose of spiritual gifts?",
+    "options": ["To make the recipient wealthy", "For ministry and the common good of the church", "To elevate the recipient above others", "To replace human effort"],
+    "answer": "For ministry and the common good of the church"
+  },
+  {
+    "question": "In SDA belief, what is the ultimate purpose of spiritual gifts?",
+    "options": ["To cause division in the church", "To equip the church for ministry and service", "To prove who is the holiest", "To replace the need for professional education"],
+    "answer": "To equip the church for ministry and service"
+  },
+  {
+    "question": "According to SDA belief, who apportions spiritual gifts to members?",
+    "options": ["The General Conference President", "The Holy Spirit", "The pastor", "The prophet"],
+    "answer": "The Holy Spirit"
+  },
+  {
+    "question": "In SDA belief, the spiritual gift of teaching is used for:",
+    "options": ["Building up the church and teaching God's word", "Debating with other denominations", "Creating new doctrines", "Replacing parental instruction"],
+    "answer": "Building up the church and teaching God's word"
+  },
+  {
+    "question": "In SDA belief, the gift of prophecy is a sign of:",
+    "options": ["The rise of a new pope", "The remnant church", "The end of time being far away", "The first angel's message"],
+    "answer": "The remnant church"
+  },
+  {
+    "question": "In SDA belief, which Bible text speaks to the continuation of the gift of prophecy in the church?",
+    "options": ["Joel 2:28-29", "Malachi 4:5", "1 Corinthians 13:8", "Matthew 24:14"],
+    "answer": "Joel 2:28-29"
+  },
+  {
+    "question": "Which of the following spiritual gifts is critical for church unity, according to SDA belief?",
+    "options": ["Tongues", "Healing", "Prophecy", "Miracles"],
+    "answer": "Prophecy"
+  },
+  {
+    "question": "What is the main message of the third angel of Revelation 14?",
+    "options": ["The hour of judgment has come", "Babylon is fallen", "Warning against the worship of the beast and his image", "Come out of Babylon"],
+    "answer": "Warning against the worship of the beast and his image"
+  },
+  {
+    "question": "Which key SDA teaching focuses on the great cosmic conflict between good and evil?",
+    "options": ["The Sanctuary Doctrine", "The Great Controversy", "Conditional Immortality", "The Investigative Judgment"],
+    "answer": "The Great Controversy"
+  },
+  {
+    "question": "According to SDA beliefs, who will help reveal sin and awaken the need for a Savior?",
+    "options": ["The Pastor", "The Holy Spirit", "The Bible", "The prophet"],
+    "answer": "The Holy Spirit"
+  },
+  {
+    "question": "What is the biblical basis for observing the Sabbath in SDA teachings?",
+    "options": ["Genesis 2:1-3", "Matthew 5:17", "Romans 13:10", "1 Corinthians 16:2"],
+    "answer": "Genesis 2:1-3"
+  },
+  {
+    "question": "What was the primary focus of the Sabbatarian Adventists immediately after 1849?",
+    "options": ["Organizing Sunday Schools", "The publishing work and spreading their distinct doctrines", "Building the first sanitarium", "Establishing the General Conference"],
+    "answer": "The publishing work and spreading their distinct doctrines"
+  },
+  {
+    "question": "Why was a formal structure needed for the publishing work?",
+    "options": ["To make ministers rich", "To legally hold property and manage finances and publishing", "To prevent other churches from copying their doctrines", "To establish a separate printing language"],
+    "answer": "To legally hold property and manage finances and publishing"
+  },
+  {
+    "question": "Who was the main advocate for a centralized publishing effort?",
+    "options": ["Joseph Bates", "James White", "Uriah Smith", "J. N. Andrews"],
+    "answer": "James White"
+  },
+  {
+    "question": "What motivated the Sabbatarian Adventists to start formally organizing?",
+    "options": ["Ellen White's dream of a new church", "Legal necessity, financial stability for ministers, and efficiency in the publishing work", "Desire to merge with the Methodists", "Pressure from the government"],
+    "answer": "Legal necessity, financial stability for ministers, and efficiency in the publishing work"
+  },
+  {
+    "question": "Which of the following best summarizes the goals of early organization?",
+    "options": ["The clarification of core doctrines", "Centralization of financial power", "Global outreach", "Doctrinal uniformity and structural stability"],
+    "answer": "Doctrinal uniformity and structural stability"
+  },
+  {
+    "question": "Why was formal organization initially resisted by some Sabbatarian Adventists?",
+    "options": ["They wanted to wait for Christ's return", "They feared becoming a new denomination", "They had no suitable leaders", "They disagreed on the Sabbath"],
+    "answer": "They feared becoming a new denomination"
+  },
+  {
+    "question": "What was the primary focus of the publishing efforts in the 1850s?",
+    "options": ["Publishing daily newspapers", "Publishing tracts and periodicals to promote Adventist beliefs", "Publishing novels", "Printing hymnals"],
+    "answer": "Publishing tracts and periodicals to promote Adventist beliefs"
+  },
+  {
+    "question": "Which publication did James White start in 1849?",
+    "options": ["The Review and Herald", "Signs of the Times", "Present Truth", "The True Sabbath"],
+    "answer": "Present Truth"
+  },
+  {
+    "question": "What was the purpose of the early Sabbath Conferences held in the late 1840s and early 1850s?",
+    "options": ["To elect the first General Conference President", "To discuss the date of Christ's return", "To promote Adventist doctrines", "To establish the first Adventist school"],
+    "answer": "To promote Adventist doctrines"
+  },
+  {
+    "question": "Who suggested the idea of systematic benevolence?",
+    "options": ["Ellen White", "Joseph Bates", "James White", "Uriah Smith"],
+    "answer": "James White"
+  },
+  {
+    "question": "What was the central reason for implementing systematic benevolence?",
+    "options": ["To fund James White's travels", "To financially support the ministers and evangelistic efforts", "To build the Battle Creek Sanitarium", "To store up wealth for the end of time"],
+    "answer": "To financially support the ministers and evangelistic efforts"
+  },
+  {
+    "question": "In what year was the system of systematic benevolence formally adopted?",
+    "options": ["1844", "1859", "1863", "1872"],
+    "answer": "1859"
+  },
+  {
+    "question": "Which of the following was a financial challenge faced by early Adventist ministers?",
+    "options": ["They had no steady source of income", "They were required to pay heavy taxes", "They were forced to be poor", "They had no legal right to own property"],
+    "answer": "They had no steady source of income"
+  },
+  {
+    "question": "What was the primary source of funding for the early Adventist movement?",
+    "options": ["Government grants", "Voluntary donations/systematic benevolence", "Bank loans", "Income from selling books"],
+    "answer": "Voluntary donations/systematic benevolence"
+  },
+  {
+    "question": "What nickname was given to the financial plan of systematic giving?",
+    "options": ["Sister Jane", "Sister Betsy", "Sister Mary", "Sister Sarah"],
+    "answer": "Sister Betsy"
+  },
+  {
+    "question": "How did the plan of systematic benevolence work?",
+    "options": ["Everyone gave 10% of their income", "Members gave donations based on their ability and gender", "Only ministers were required to give", "It was a one-time offering"],
+    "answer": "Members gave donations based on their ability and gender"
+  },
+  {
+    "question": "How did systematic benevolence differ from traditional tithing?",
+    "options": ["It was only for the poor", "It encouraged voluntary giving based on income and gender", "It was mandatory", "It funded only the publishing work"],
+    "answer": "It encouraged voluntary giving based on income and gender"
+  },
+  {
+    "question": "What was one of the early purposes of systematic benevolence?",
+    "options": ["To build a new church headquarters", "To support ministers and their families", "To buy land for a school", "To create a pension fund"],
+    "answer": "To support ministers and their families"
+  },
+  {
+    "question": "What was the goal of introducing systematic benevolence in the early Adventist Church?",
+    "options": ["To pay off the Millerite debts", "To ensure ministers and publishing efforts were financially supported", "To finance foreign missions", "To establish a central bank"],
+    "answer": "To ensure ministers and publishing efforts were financially supported"
+  },
+  {
+    "question": "How did the development of systematic benevolence contribute to the church’s growth?",
+    "options": ["It led to the adoption of tithing", "It provided the necessary financial stability to support ministers and publishing work", "It attracted wealthy members", "It gave Adventists political influence"],
+    "answer": "It provided the necessary financial stability to support ministers and publishing work"
+  },
+  {
+    "question": "Which of the following played a crucial role in encouraging organization among hesitant Adventists?",
+    "options": ["Ellen White’s visions", "Financial crisis", "Persecution", "Political endorsements"],
+    "answer": "Ellen White’s visions"
+  },
+  {
+    "question": "What was the legal term for the organized publishing work?",
+    "options": ["The Seventh-day Adventist Publishing House", "The Advent Review Publishing Association", "The Battle Creek Press", "The General Conference Press"],
+    "answer": "The Advent Review Publishing Association"
+  },
+  {
+    "question": "Where was the first Adventist office established?",
+    "options": ["New York", "Battle Creek, Michigan", "Boston", "Portland, Maine"],
+    "answer": "Battle Creek, Michigan"
+  },
+  {
+    "question": "What major event cemented the need for church organization?",
+    "options": ["The Advent Review Publishing Association needed to legally hold property", "James White retired", "The first mission trip failed", "They needed a new hymnbook"],
+    "answer": "The Advent Review Publishing Association needed to legally hold property"
+  },
+  {
+    "question": "What name was initially adopted by the organized church in 1860?",
+    "options": ["Church of God", "Seventh-day Adventist Church", "Advent Christians", "Bible Christians"],
+    "answer": "Seventh-day Adventist Church"
+  },
+  {
+    "question": "In what year did the Advent Review Publishing Association adopt a legal name?",
+    "options": ["1859", "1860", "1863", "1870"],
+    "answer": "1860"
+  },
+  {
+    "question": "In what year was the name 'Seventh-day Adventist Church' adopted?",
+    "options": ["1860", "1863", "1914", "1850"],
+    "answer": "1860"
+  },
+  {
+    "question": "Who suggested the name “Seventh-day Adventist” for the denomination?",
+    "options": ["James White", "Ellen White", "David Hewitt", "Joseph Bates"],
+    "answer": "David Hewitt"
+  },
+  {
+    "question": "Why was the name “Seventh-day Adventist” chosen for the denomination?",
+    "options": ["It sounded professional", "It represented the church’s two main beliefs: the Sabbath and the Second Coming", "It was the only name available", "It honored William Miller"],
+    "answer": "It represented the church’s two main beliefs: the Sabbath and the Second Coming"
+  },
+  {
+    "question": "What is the significance of the name 'Seventh-day Adventist'?",
+    "options": ["It emphasizes the observance of the first-day Sabbath and Christ's first coming", "It emphasizes the observance of the seventh-day Sabbath and belief in Christ's Second Coming", "It emphasizes a focus on missions", "It signifies a commitment to legalism"],
+    "answer": "It emphasizes the observance of the seventh-day Sabbath and belief in Christ's Second Coming"
+  },
+  {
+    "question": "The General Conference of Seventh-day Adventists was formally organized in what year?",
+    "options": ["1859", "1860", "1863", "1888"],
+    "answer": "1863"
+  },
+  {
+    "question": "Which key event in 1863 solidified the organization of the church?",
+    "options": ["The General Conference of Seventh-day Adventists was organized", "The Battle Creek Sanitarium was founded", "The first missionary was sent out", "The health message was first given"],
+    "answer": "The General Conference of Seventh-day Adventists was organized"
+  },
+  {
+    "question": "What was the function of the General Conference?",
+    "options": ["It was only a financial body", "It served as a unifying organization to oversee the work of local conferences", "It only focused on missions", "It was a temporary body"],
+    "answer": "It served as a unifying organization to oversee the work of local conferences"
+  },
+  {
+    "question": "What were the main catalysts for the shift toward formal organization?",
+    "options": ["Ellen White's visions and health reform", "Legal and financial pressures", "The Civil War and political upheaval", "The need for a president"],
+    "answer": "Legal and financial pressures"
+  },
+  {
+    "question": "What was Ellen White's role in the organization process?",
+    "options": ["She opposed it", "Her visions confirmed the need for organization", "She served as the first General Conference president", "She was only a member"],
+    "answer": "Her visions confirmed the need for organization"
+  },
+  {
+    "question": "Who was the first President of the General Conference?",
+    "options": ["Uriah Smith", "James White", "J. N. Andrews", "G. I. Butler"],
+    "answer": "James White"
+  },
+  {
+    "question": "What was the main reason for establishing local Conferences?",
+    "options": ["To divide the church", "To provide a structure for cooperation among Adventist congregations", "To create more jobs for ministers", "To establish separate doctrines"],
+    "answer": "To provide a structure for cooperation among Adventist congregations"
+  },
+  {
+    "question": "Why was church organization especially important for handling property issues?",
+    "options": ["It prevented the government from seizing the property", "It allowed Adventists to legally hold and manage property for churches and publishing houses", "It was a requirement for tax exemption", "It allowed them to sell property easily"],
+    "answer": "It allowed Adventists to legally hold and manage property for churches and publishing houses"
+  },
+  {
+    "question": "What did many early Adventists fear about organizing into a denomination?",
+    "options": ["That they would be too small to succeed", "That organization would lead to a loss of spiritual freedom", "That they would be ridiculed", "That Christ would return before they finished"],
+    "answer": "That organization would lead to a loss of spiritual freedom"
+  },
+  {
+    "question": "What was one of the reasons for the slow development of organization?",
+    "options": ["They had too much money", "They believed Christ’s return was imminent and organizing was unnecessary", "They had no leader", "They were waiting for a sign"],
+    "answer": "They believed Christ’s return was imminent and organizing was unnecessary"
+  },
+  {
+    "question": "How did the organization of the church contribute to its success?",
+    "options": ["It focused only on the local level", "It spread Adventist beliefs and created unity among believers", "It led to the abandonment of key doctrines", "It became a political movement"],
+    "answer": "It spread Adventist beliefs and created unity among believers"
+  },
+  {
+    "question": "What was the main reason some Adventists were initially opposed to adopting a formal name?",
+    "options": ["They wanted to be called 'The Saints'", "They associated naming with forming a new denomination", "They wanted a more prophetic name", "They feared persecution"],
+    "answer": "They associated naming with forming a new denomination"
+  },
+  {
+    "question": "What was the significance of the Michigan Conference in Adventist history?",
+    "options": ["It hosted the first General Conference", "It was the location of the Battle Creek Sanitarium", "It was the first organized Adventist local conference", "It was the birthplace of Ellen White"],
+    "answer": "It was the first organized Adventist local conference"
+  },
+  {
+    "question": "What was the role of Uriah Smith in the early Adventist movement?",
+    "options": ["First General Conference President", "Editor of the Advent Review", "First SDA missionary", "Treasurer"],
+    "answer": "Editor of the Advent Review"
+  },
+  {
+    "question": "Who authored the periodical ‘Present Truth’?",
+    "options": ["Uriah Smith", "James White", "Joseph Bates", "Ellen White"],
+    "answer": "James White"
+  },
+  {
+    "question": "What was the long-term title of the main Adventist periodical?",
+    "options": ["The Present Truth", "The Review and Herald", "Signs of the Times", "The Advent Herald"],
+    "answer": "The Review and Herald"
+  },
+  {
+    "question": "What was the original title of the Adventist Review?",
+    "options": ["Second Advent Review and Sabbath Herald", "The Present Truth", "The Signs of the Times", "The General Conference Bulletin"],
+    "answer": "Second Advent Review and Sabbath Herald"
+  },
+  {
+    "question": "What was the primary motivation for James White to establish a legal publishing body?",
+    "options": ["To become famous", "To gain legal protection and ownership of church property", "To compete with secular publishers", "To pay off the Millerite debt"],
+    "answer": "To gain legal protection and ownership of church property"
+  },
+  {
+    "question": "What was the primary goal of the early Sabbatarian publishing work?",
+    "options": ["To make money", "To spread the doctrines of the Sabbath and the Second Coming", "To publish health books", "To produce educational materials"],
+    "answer": "To spread the doctrines of the Sabbath and the Second Coming"
+  },
+  {
+    "question": "What does 'Heritage' mean in a general context?",
+    "options": ["Tradition", "History", "Inheritance or birthright", "Legacy"],
+    "answer": "Inheritance or birthright"
+  },
+  {
+    "question": "What does 'Church Heritage' refer to?",
+    "options": ["Church traditions", "History of the church and its significant impact on Christianity", "Doctrinal beliefs of a church", "The church's rituals"],
+    "answer": "History of the church and its significant impact on Christianity"
+  },
+  {
+    "question": "What does 'Seventh-day Adventist Heritage' focus on?",
+    "options": ["The rituals of the SDA church", "The prophetic roots and history of the SDA church", "The Sabbath day only", "Adventist financial contributions"],
+    "answer": "The prophetic roots and history of the SDA church"
+  },
+  {
+    "question": "Where did the SDA Church originate?",
+    "options": ["West Africa", "Europe", "East North Central of America", "South America"],
+    "answer": "East North Central of America"
+  },
+  {
+    "question": "Who was the first SDA missionary to Nigeria?",
+    "options": ["Ellen G. White", "James White", "Uriah Smith", "Elder D.C. Babcock"],
+    "answer": "Elder D.C. Babcock"
+  },
+  {
+    "question": "In what year did the first SDA missionary arrive in Nigeria?",
+    "options": ["1901", "1914", "1930", "1950"],
+    "answer": "1914"
+  },
+  {
+    "question": "Which European region did Michal Czechowski help establish the first SDA church outside North America?",
+    "options": ["Southern Germany", "Northern Italy", "France", "England"],
+    "answer": "Northern Italy"
+  },
+  {
+    "question": "Where was the first Seventh-day Adventist Church established in Europe?",
+    "options": ["England", "France", "Switzerland", "Germany"],
+    "answer": "Switzerland"
+  },
+  {
+    "question": "In what year did Michal Czechowski establish the first SDA church in Europe?",
+    "options": ["1863", "1867", "1874", "1888"],
+    "answer": "1867"
+  },
+  {
+    "question": "Who is considered the first official Seventh-day Adventist missionary?",
+    "options": ["Ellen G. White", "James White", "John Nevins Andrews", "Joseph Bates"],
+    "answer": "John Nevins Andrews"
+  },
+  {
+    "question": "Which book by Ellen G. White describes the cosmic conflict between good and evil?",
+    "options": ["Steps to Christ", "The Desire of Ages", "The Great Controversy", "Patriarchs and Prophets"],
+    "answer": "The Great Controversy"
+  },
+  {
+    "question": "Who is described as the most translated non-fiction author in the history of literature?",
+    "options": ["C. S. Lewis", "Ellen G. White", "John Bunyan", "Leo Tolstoy"],
+    "answer": "Ellen G. White"
+  },
+  {
+    "question": "Which book by Ellen G. White was originally published in 1898 and focuses on the life of Jesus?",
+    "options": ["Steps to Christ", "The Desire of Ages", "The Great Controversy", "Patriarchs and Prophets"],
+    "answer": "The Desire of Ages"
+  },
+  {
+    "question": "What is the major theme of Ellen G. White’s book, ‘The Desire of Ages’?",
+    "options": ["The Second Coming", "The life and ministry of Jesus Christ", "The history of the early church", "Prophecy of the end-time"],
+    "answer": "The life and ministry of Jesus Christ"
+  },
+  {
+    "question": "What is the title of Ellen G. White's most well-known book on Christian lifestyle?",
+    "options": ["The Ministry of Healing", "Steps to Christ", "Education", "Counsels on Health"],
+    "answer": "Steps to Christ"
+  },
+  {
+    "question": "Which book by Ellen G. White discusses the importance of a healthy lifestyle?",
+    "options": ["The Desire of Ages", "The Ministry of Healing", "Patriarchs and Prophets", "The Great Controversy"],
+    "answer": "The Ministry of Healing"
+  },
+  {
+    "question": "Ellen G. White is known for writing extensively about what aspect of Christian life?",
+    "options": ["Political reform", "Prophecy and health reform", "Economic policy", "Denominational organization"],
+    "answer": "Prophecy and health reform"
+  },
+  {
+    "question": "Which of these was a co-founder of the Seventh-day Adventist Church?",
+    "options": ["William Miller", "Joshua V. Himes", "Joseph Bates", "S. S. Snow"],
+    "answer": "Joseph Bates"
+  },
+  {
+    "question": "Who is the co-founder of the Seventh-day Adventist Church who also served as president of the General Conference?",
+    "options": ["Joseph Bates", "James White", "Uriah Smith", "J. N. Andrews"],
+    "answer": "James White"
+  },
+  {
+    "question": "What year did James White suffer a paralytic stroke?",
+    "options": ["1863", "1865", "1888", "1901"],
+    "answer": "1865"
+  },
+  {
+    "question": "Who took over as General Conference President after James White in 1865?",
+    "options": ["Uriah Smith", "G.I. Butler", "A.G. Daniells", "J. N. Andrews"],
+    "answer": "G.I. Butler"
+  },
+  {
+    "question": "Which General Conference President served for the longest term?",
+    "options": ["James White", "A.G. Daniells", "G.I. Butler", "Ted Wilson"],
+    "answer": "A.G. Daniells"
+  }
+]
